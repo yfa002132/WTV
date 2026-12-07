@@ -4,7 +4,7 @@
     "code": 168,
     "desktopName": "1.6.8",
     "desktopCode": 168,
-    "iosName": "1.0.6",
+    "iosName": "1.6.7",
     "minAndroid": "8.0",
     "minIOS": "16.0",
     "minMacOS": "10.13",
@@ -35,7 +35,7 @@
     },
     {
       "id": "ios",
-      "versionName": "1.0.6",
+      "versionName": "1.6.7",
       "downloads": [
         {
           "name": "打开安装页",
@@ -47,7 +47,7 @@
     },
     {
       "id": "web",
-      "versionName": "1.0.6",
+      "versionName": "1.6.7",
       "downloads": [
         {
           "name": "立即体验",
